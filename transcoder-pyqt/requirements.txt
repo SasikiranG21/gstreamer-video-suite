@@ -1,0 +1,3 @@
+PyQt5>=5.15
+PyGObject>=3.46
+gst-python>=1.18
